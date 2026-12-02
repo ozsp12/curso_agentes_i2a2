@@ -1,14 +1,12 @@
 # Engenharia de Agentes de IA em Produção · I2A2
 
-Diário técnico de **Osvaldo L. Santos-Pereira, PhD**, para o curso [Engenharia de Agentes de IA em Produção](https://i2a2.org.br/cursos/engenharia-de-agentes-em-producao), do I2A2 Brasil. O repositório documenta o estudo das aulas e a evolução das atividades práticas, com decisões de arquitetura, experimentos reproduzíveis e resultados de avaliação.
+Diário técnico de **Osvaldo L. Santos-Pereira, PhD**, para o curso [Engenharia de Agentes de IA em Produção](https://i2a2.org.br/cursos/engenharia-de-agentes-em-producao), do I2A2 Brasil. O repositório documenta o conteúdo das aulas e a evolução das atividades práticas, incluindo decisões de arquitetura, experimentos reproduzíveis e resultados de avaliação.
 
 ## Aulas
 
 ### Aula 1 — O que é um agente inteligente?
 
-A primeira aula aborda a distinção entre um modelo de linguagem (LLM) isolado, um workflow e um agente que escolhe a próxima ação com base nas observações das ferramentas. O estudo cobre o estado entre chamadas, os critérios de parada, a verificação de dados externos e a avaliação da variabilidade das respostas.
-
-O projeto integrador **AccountingAgent (MeuAssistenteContábil)** dá contexto a esses conceitos. O caso de estudo parte de documentos fiscais e acompanha a extração de campos, a proposta de lançamento, a validação e o registro para auditoria.
+A primeira aula distingue um modelo de linguagem (LLM) isolado, um workflow e um agente que escolhe a próxima ação com base nas observações das ferramentas. O estudo cobre o estado entre chamadas, os critérios de parada, a verificação de dados externos e a avaliação da variabilidade das respostas. O projeto integrador **AccountingAgent (MeuAssistenteContábil)** contextualiza esses conceitos. O estudo de caso parte de documentos fiscais e acompanha a extração de campos, a proposta de lançamento, a validação e o registro para auditoria.
 
 ## Autor
 
